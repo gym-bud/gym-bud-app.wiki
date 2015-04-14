@@ -1,4 +1,4 @@
-``Welcome to the gym-bud-app wiki!
+Welcome to the gym-bud-app wiki!
 
 # Server configuration
 
